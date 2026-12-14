@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Dashboard</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="min-h-screen bg-sky-100 p-4 text-slate-800">
+  <main class="mx-auto max-w-xl space-y-4">
+    <h1 class="text-2xl font-bold">Weather Dashboard</h1>
+    <form id="form" class="flex gap-2">
+      <input id="city" class="min-w-0 flex-1 rounded-lg border p-3" placeholder="Search city" required>
+      <button class="rounded-lg bg-sky-600 px-4 text-white">Search</button>
+    </form>
+    <div id="spinner" class="mx-auto hidden h-8 w-8 animate-spin rounded-full border-4 border-sky-600 border-t-transparent"></div>
+    <p id="error" class="hidden rounded-lg bg-red-100 p-3 text-red-700"></p>
+    <section id="result" class="hidden rounded-xl bg-white p-4 shadow">
+      <h2 id="name" class="text-xl font-semibold"></h2>
+      <p id="temp" class="text-5xl font-bold"></p>
+      <p id="info"></p>
+      <button id="save" class="mt-2 rounded-lg border px-3 py-1">Save to favorites</button>
+      <div id="days" class="mt-4 grid grid-cols-3 gap-2 text-center sm:grid-cols-5"></div>
+    </section>
+    <section>
+      <h2 class="font-semibold">Favorites</h2>
+      <ul id="favorites" class="mt-2 flex flex-wrap gap-2"></ul>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
